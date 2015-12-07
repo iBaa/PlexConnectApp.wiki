@@ -1,4 +1,4 @@
-# Features
+### Features
 
 - browse your media using basic layouts for movies, tv shows, music, photos
 - access own/shared libraries, local and remote
@@ -13,7 +13,7 @@
 - shuffle playlist/tracks (02Dec15)
 - stacked media (04Dec15)
 
-# Limitations
+### Limitations
 (as in not yet implemented)
 - PlexGDM, PMS per IP
 - myPlex Home user
